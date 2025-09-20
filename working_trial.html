@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>AJMS</title><link rel='stylesheet' href='css/style.css'></head><body>
+<header class="topbar">
+  <div class="brand">sistem accounting</div>
+  <div class="title">Accounting Journal Management System - Admin</div>
+  <div class="user">Administrator Admin ▾</div>
+</header>
+<div class="sidebar">
+  <nav>
+    <a href="index.html" class="nav-item" data-link>Dashboard</a>
+    <a href="journal.html" class="nav-item" data-link>Journal Entries</a>
+    <div class="nav-section">Report</div>
+    <a href="working_trial.html" class="nav-item" data-link>Working Trial Balance</a>
+    <a href="trial_balance.html" class="nav-item" data-link>Trial Balance</a>
+    <div class="nav-section">Maintenance</div>
+    <a href="groups.html" class="nav-item" data-link>Group List</a>
+    <a href="accounts.html" class="nav-item" data-link>Accounts List</a>
+    <a href="users.html" class="nav-item" data-link>User List</a>
+    <a href="settings.html" class="nav-item" data-link>Settings</a>
+  </nav>
+</div>
+<main class="content">
+
+  <section class="page-header"><h2>Working Trial Balance</h2></section>
+  <section class="card"><div class="filter"><label>Date From <input type="date" id="wt_from"></label><label>Date To <input type="date" id="wt_to"></label><button class="btn" id="wt_filter">Filter</button></div>
+  <h3 class="center">Accounting Journal Management System<br/>Working Trial Balance</h3>
+  <table class="table" id="wt_table"><thead><tr><th>Date</th><th>Description</th><th>Ref. Code.</th><th>Amount</th></tr></thead><tbody></tbody><tfoot><tr><td colspan="3" class="right">Total</td><td id="wt_total">0</td></tr></tfoot></table></section>
+
+</main>
+<footer class="footer">Copyright © 2025. All rights reserved by wilsen <span class="right">Software-accounting</span></footer>
+<script src='js/app.js'></script><script src="assets/js/crud.js"></script>
+</body></html>

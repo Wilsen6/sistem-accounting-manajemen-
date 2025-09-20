@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>AJMS</title><link rel='stylesheet' href='css/style.css'></head><body>
+<header class="topbar">
+  <div class="brand">sistem accounting</div>
+  <div class="title">Accounting Journal Management System - Admin</div>
+  <div class="user">Administrator Admin ▾</div>
+</header>
+<div class="sidebar">
+  <nav>
+    <a href="index.html" class="nav-item" data-link>Dashboard</a>
+    <a href="journal.html" class="nav-item" data-link>Journal Entries</a>
+    <div class="nav-section">Report</div>
+    <a href="working_trial.html" class="nav-item" data-link>Working Trial Balance</a>
+    <a href="trial_balance.html" class="nav-item" data-link>Trial Balance</a>
+    <div class="nav-section">Maintenance</div>
+    <a href="groups.html" class="nav-item" data-link>Group List</a>
+    <a href="accounts.html" class="nav-item" data-link>Accounts List</a>
+    <a href="users.html" class="nav-item" data-link>User List</a>
+    <a href="settings.html" class="nav-item" data-link>Settings</a>
+  </nav>
+</div>
+<main class="content">
+
+  <section class="page-header"><h2>List of Accounts <button class="btn primary" id="addAccountBtn">+ Add New</button></h2></section>
+  <section class="card"><table class="table" id="accountsTable"><thead><tr><th>#</th><th>Date Created</th><th>Account</th><th>Description</th><th>Status</th><th>Action</th></tr></thead><tbody></tbody></table></section>
+  <div class="modal" id="accountModal">
+  <div class="modal-dialog">
+    <h3 id="accountModalTitle">Add Account</h3>
+    <label>Account
+      <input id="a_name">
+    </label>
+    <label>Description
+      <textarea id="a_desc"></textarea>
+    </label>
+    <label>Group
+      <select id="a_group">
+        <option value="">Please select here</option>
+      </select>
+    </label>
+    <div class="modal-actions">
+      <button class="btn primary" id="a_save">Save</button>
+      <button class="btn" id="a_cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="footer">Copyright © 2025. All rights reserved by wilsen <span class="right">Software-accounting</span></footer>
+<script src='js/app.js'></script>
+</body></html>

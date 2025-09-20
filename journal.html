@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>AJMS</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">sistem accounting</div>
+  <div class="title">Accounting Journal Management System - Admin</div>
+  <div class="user">Administrator Admin ▾</div>
+</header>
+<div class="sidebar">
+  <nav>
+    <a href="index.html" class="nav-item" data-link>Dashboard</a>
+    <a href="journal.html" class="nav-item" data-link>Journal Entries</a>
+    <div class="nav-section">Report</div>
+    <a href="working_trial.html" class="nav-item" data-link>Working Trial Balance</a>
+    <a href="trial_balance.html" class="nav-item" data-link>Trial Balance</a>
+    <div class="nav-section">Maintenance</div>
+    <a href="groups.html" class="nav-item" data-link>Group List</a>
+    <a href="accounts.html" class="nav-item" data-link>Accounts List</a>
+    <a href="users.html" class="nav-item" data-link>User List</a>
+    <a href="settings.html" class="nav-item" data-link>Settings</a>
+  </nav>
+</div>
+<main class="content">
+
+  <section class="page-header"><h2>Journal Entries <button class="btn primary" id="addJournalBtn">Add New Journal Entry</button></h2></section>
+  <section class="card">
+    <table class="table" id="journalTable">
+      <thead><tr><th>Date</th><th>Journal Code</th><th>Description</th><th>Debit</th><th>Credit</th><th>Encoded By</th><th>Action</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="journalModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <h3 id="journalModalTitle">Add New Journal Entry</h3>
+      <label>Date <input type="date" id="je_date"></label>
+      <label>Description <textarea id="je_desc"></textarea></label>
+      <div class="flex-row">
+        <div>
+          <label>Account Group
+            <select id="a_group">
+              <option value="">Please select group first</option>
+            </select>
+          </label>
+          <label>Account
+            <select id="je_account">
+              <option value="">Select group above first</option>
+            </select>
+          </label>
+        </div>
+        <div>
+          <label>Amount <input type="number" id="je_amount" min="0" value="0"></label>
+          <label>Type
+            <select id="je_type"><option value="debit">Debit</option><option value="credit">Credit</option></select>
+          </label>
+        </div>
+      </div>
+      <div><button class="btn" id="je_add_line">+ Add Line</button></div>
+      <div class="table-wrap"><table class="table" id="je_lines"><thead><tr><th>Account</th><th>Group</th><th>Debit</th><th>Credit</th><th>Action</th></tr></thead><tbody></tbody></table></div>
+      <div class="modal-actions"><button class="btn primary" id="je_save">Save</button><button class="btn" id="je_cancel">Cancel</button></div>
+    </div>
+  </div>
+
+</main>
+<footer class="footer">Copyright © 2025. All rights reserved by wilsen <span class="right">Software-accounting</span></footer>
+<script src='js/app.js'></script>
+</body>
+</html>
